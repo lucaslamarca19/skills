@@ -20,6 +20,13 @@
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "bc6640f61d264c01ae9d66c3c7b6cab4a6d6f926",
+      "computedHash": "1a4c616d0d2ef45386aa45d55c20ea8b1388eac092293b388d8e3e22f2ab65e3",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     }
   },
   "version": 2
